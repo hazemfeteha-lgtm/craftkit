@@ -42,7 +42,7 @@ python craftkit.py serve . --port 8000
 python -m unittest discover -s tests -v
 ```
 
-التشغيل التلقائي للاختبارات مُعدّ عبر GitHub Actions على Python 3.9–3.12.
+التشغيل التلقائي للاختبارات مُعدّ عبر GitHub Actions على Python 3.10–3.12.
 
 ## الترخيص / License
 
